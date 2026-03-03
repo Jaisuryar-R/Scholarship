@@ -1,0 +1,8 @@
+/* Empty to override Vite defaults */
+.min-h-screen {
+  min-height: 100vh;
+}
+
+.flex-1 {
+  flex: 1;
+}
