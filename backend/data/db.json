@@ -1,5 +1,20 @@
 {
-  "users": [],
+  "users": [
+    {
+      "id": "1780153636108",
+      "name": "Surya",
+      "email": "nobinobita2525@gmail.com",
+      "password": "1234567",
+      "role": "student"
+    },
+    {
+      "id": "1780656112807",
+      "name": "jjurya",
+      "email": "suryas62270@gmail.com",
+      "password": "1234567",
+      "role": "admin"
+    }
+  ],
   "scholarships": [],
   "blockedDomains": [],
   "fraudReports": []
